@@ -1,0 +1,27 @@
+Password Strength Analyzer — Complete Python Software
+
+Language: Python 3.10+
+GUI Framework: Tkinter
+External Libraries: None required
+
+Software features
+- Real-time password analysis: Instantly evaluate passwords as users type.
+- Strength classification: Very Weak, Weak, Moderate, Strong, and Very Strong.
+- Strength meter: Visual progress bar with a color indicator.
+- Password checks: Analyze length, uppercase, lowercase, digits, symbols, and repeated characters.
+- Common-password detection: Identify frequently used and predictable passwords.
+- Pattern detection: Flag sequences such as 123456, abcdef, and qwerty.
+- Estimated entropy: Display an approximate complexity estimate in bits.
+- Security recommendations: Explain how to improve weak passwords.
+- Password generator: Create random passwords using Python's secrets module.
+- Show/hide password: Control password visibility.
+- Privacy-focused: Analyze passwords locally without sending them to a server or saving them in logs.
+
+
+How to run the application
+1. Download and extract the ZIP file.
+2. Open the extracted project folder in VS Code or a terminal.
+3. Run:
+Bash
+python password_strength_analyzer.py
+
